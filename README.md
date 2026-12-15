@@ -81,10 +81,6 @@ I believe in continuous learning, practical experience, and turning ideas into r
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=suvad-x&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-### GitHub Achievements
-
-<img src="https://github-profile-trophy-fork-two.vercel.app/?username=suvad-x&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" />
-
 </div>
 
 ---
