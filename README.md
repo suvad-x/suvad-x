@@ -1,12 +1,12 @@
  <div align="center">
 
-# 👨‍💻 Muhammad Suaid Dawar
+# 👨‍💻 Muhammad Suvaid Dawar
 
 ### `Cybersecurity Student | Developer | Tech Enthusiast`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Cybersecurity+Student+%F0%9F%94%90;Java+%7C+Python+%7C+MySQL;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:090979,50:302b63,100:00d4ff&text=SUAID%20DAWAR&fontColor=ffffff&fontSize=50&fontAlignY=55&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:090979,50:302b63,100:00d4ff&text=SUVAID%20DAWAR&fontColor=ffffff&fontSize=50&fontAlignY=55&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-suvad--x-181717?style=for-the-badge&logo=github)](https://github.com/suvad-x)
 [![Profile Views](https://komarev.com/ghpvc/?username=suvad-x&style=for-the-badge&color=blueviolet)](https://github.com/suvad-x)
