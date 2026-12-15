@@ -19,26 +19,24 @@
 
 ## 🧑‍💻 About Me
 
-```python
-class Suvaid:
-    def __init__(self):
-        self.name = "Muhammad Suvaid Dawar"
-        self.username = "suvad-x"
-        self.education = "Cybersecurity Student at UET Lahore"
-        self.interests = [
-            "Cybersecurity",
-            "Software Development",
-            "Database Management",
-            "Web Development"
-        ]
-        self.languages = ["Java", "Python", "SQL"]
-        self.current_focus = "Learning and Building"
+## 👨‍💻 About Me
 
-    def ambition(self):
-        return "Turning knowledge into real-world solutions."
+Hi! I'm **Muhammad Suvaid Dawar**, a Cybersecurity student at the University of Engineering and Technology (UET), Lahore.
 
-me = Suvaid()
-```
+I'm passionate about technology, programming, cybersecurity, and building innovative digital solutions.
+
+- 🎓 **Education:** Cybersecurity Student at UET Lahore.
+- 🔐 **Interests:** Cybersecurity, Information Security & Ethical Hacking.
+- 💻 **Programming:** Java, Python & SQL.
+- 🗄️ **Databases:** MySQL, Database Design & Management.
+- 🌐 **Development:** Website Development & Modern Web Technologies.
+- ⚙️ **Tools:** Git, GitHub, IntelliJ IDEA & VS Code.
+- 🚀 **Currently:** Improving my programming skills and building practical projects.
+- 🎯 **Goal:** To become a skilled cybersecurity professional and software developer.
+
+I believe in continuous learning, practical experience, and turning ideas into reality.
+
+**"Learning today, building tomorrow."**
 
 - 🎓 Studying Cybersecurity at UET Lahore.
 - 🔐 Interested in cybersecurity and digital security.
