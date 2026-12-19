@@ -1,149 +1,55 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=230&section=header&text=Muhammad%20Suvaid%20Dawar&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Student%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=15" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Cybersecurity+Student;Java+%7C+Python+%7C+MySQL;Building+Ideas+Into+Projects;Learning+Something+New+Every+Day" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=suvad-x&label=PROFILE+VIEWS&color=00d9ff&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/suvad-x?label=FOLLOWERS&style=for-the-badge&color=blueviolet" />
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Muhammad Suvaid Dawar — Cybersecurity Student and Full-Stack Developer" />
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-suvad--x-181717?style=for-the-badge&logo=github)](https://github.com/suvad-x)
-
-</div>
-
----
-
-## About Me
-
-Hi, I'm **Muhammad Suvaid Dawar**, a Cybersecurity student at the University of Engineering and Technology (UET), Lahore.
-
-I'm passionate about technology, programming, cybersecurity, and building practical digital solutions.
-
-- **Education:** Cybersecurity Student at UET Lahore  
-- **Interests:** Cybersecurity, Information Security & Ethical Hacking  
-- **Programming:** Java, Python & SQL  
-- **Databases:** MySQL, Database Design & Management  
-- **Development:** Website Development & Modern Web Technologies  
-- **Tools:** Git, GitHub, IntelliJ IDEA & VS Code  
-- **Currently:** Improving programming skills and building practical projects  
-- **Goal:** To become a skilled cybersecurity professional and software developer  
-
-I believe in continuous learning, practical experience, and turning ideas into reality.
-
-> **"Learning today, building tomorrow."**
-
----
-
-## Technology Stack
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,mysql" />
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="About me" />
 </p>
 
-### Web Development
+<br/>
+<img src="assets/h-stack.svg" width="100%" alt="Tech Stack" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" /></td>
+    <td align="center"><b>Frontend &amp; Backend</b><br/><br/><img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,bootstrap&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b><br/><br/><img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark" /></td>
+    <td align="center"><b>Tools &amp; Platforms</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,vercel&theme=dark" /></td>
+  </tr>
+</table>
+
+<br/>
+<img src="assets/h-projects.svg" width="100%" alt="Featured Projects" />
+
+<p align="center">
+  <a href="https://github.com/suvad-x/java_visualizer"><img src="assets/java-visualizer.svg" width="100%" alt="Java Visualizer" /></a>
 </p>
 
-### Tools & Environment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux" />
+<p align="center">
+  <a href="https://viosti.com"><img src="assets/viosti.svg" width="100%" alt="Viosti" /></a>
+</p>
+<p align="center">
+  <a href="https://mine-ludo.vercel.app"><img src="assets/ludo.svg" width="100%" alt="Ludo Online" /></a>
+</p>
+<p align="center">
+  <img src="assets/resumify.svg" width="100%" alt="Resumify" />
+</p>
+<p align="center">
+  <img src="assets/scam-detector.svg" width="100%" alt="Scam Detector" />
 </p>
 
-### Databases
+<br/>
+<img src="assets/h-connect.svg" width="100%" alt="Let's Connect" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
+<p align="center">
+  <a href="https://github.com/suvad-x"><img src="https://img.shields.io/badge/GitHub-suvad--x-0b1226?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-e63946?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hi-22d3ee?style=for-the-badge&logo=gmail&logoColor=0b1226" /></a>
 </p>
 
----
-
-## GitHub Analytics
-
-<div align="center">
-
-### Overall Statistics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=suvad-x&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suvad-x&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
-
-### Contribution Streak
-
-<img width="75%" src="https://streak-stats.demolab.com?user=suvad-x&theme=tokyonight&hide_border=true&border_radius=10" />
-
-### Contribution Activity Graph
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=suvad-x&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## Featured Projects
-
-### VermontNutra — Wellness Website
-
-A website focused on wellness, healthcare-related content, and online presence.
-
-**Website:** [vermonnutra.com](https://vermonnutra.com)
-
-### Java & Object-Oriented Programming
-
-Exploring Java programming with a focus on object-oriented concepts — inheritance, abstraction, polymorphism, and real-world applications.
-
-### Database Management Projects
-
-Practicing SQL queries, MySQL, database relationships, joins, indexing, and database design.
-
-### Cybersecurity Learning
-
-Exploring information security, networking fundamentals, and cybersecurity concepts through learning and practical projects.
-
----
-
-## Current Learning Focus
-
-| Technology       | Focus                          |
-|------------------|--------------------------------|
-| Java             | OOP & Advanced Programming     |
-| Python           | Programming & Automation       |
-| MySQL            | Queries & Database Design      |
-| Cybersecurity    | Security Fundamentals          |
-| Git & GitHub     | Version Control                |
-| Web Development  | Website Building               |
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://github.com/suvad-x">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://vermonnutra.com">
-  <img src="https://img.shields.io/badge/Website-00AEEF?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Developer Philosophy
-
-*"Learn continuously. Build consistently. Improve relentlessly."*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=Code.+Learn.+Build.+Repeat.;The+journey+has+just+begun" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer" width="100%" />
-
-</div>
+<br/>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Learning today, building tomorrow." />
+</p>
