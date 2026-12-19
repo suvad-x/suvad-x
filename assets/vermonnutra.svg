@@ -1,37 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
-  <defs><clipPath id="c"><rect width="1000" height="280" rx="22"/></clipPath>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1226"/><stop offset="1" stop-color="#141f45"/></linearGradient></defs>
-  <style>
-    .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-    .fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
-    .pulse{animation:pu 1.6s ease-in-out infinite}@keyframes pu{50%{opacity:.25}}
-    .cap{animation:cp 3s ease-in-out infinite}.cap2{animation:cp 3s ease-in-out .8s infinite}@keyframes cp{50%{transform:translateY(-10px)}}
-  </style>
-  <g clip-path="url(#c)">
-    <rect width="1000" height="280" fill="url(#bg)"/>
-    <circle class="fl" cx="880" cy="70" r="175" fill="#c084fc"/>
-    <circle cx="690" cy="235" r="28" fill="#2dd4bf"/>
-    <g transform="translate(440 28) scale(1.12)">
-      <g class="fl">
-        <rect x="352" y="40" width="64" height="18" rx="5" fill="#f8fafc"/>
-        <rect x="340" y="58" width="88" height="150" rx="18" fill="#f8fafc"/>
-        <rect x="340" y="100" width="88" height="66" fill="#c084fc"/>
-        <text x="384" y="128" text-anchor="middle" class="f" font-size="13" font-weight="900" fill="#fff" letter-spacing="1">CALCIUM</text>
-        <text x="384" y="150" text-anchor="middle" class="f" font-size="20" font-weight="900" fill="#fff">Ca</text>
-      </g>
-      <g class="cap"><rect x="432" y="150" width="38" height="18" rx="9" fill="#fbbf24" transform="rotate(-30 451 159)"/><rect x="432" y="150" width="19" height="18" rx="9" fill="#f8fafc" transform="rotate(-30 451 159)"/></g>
-      <g class="cap2"><rect x="300" y="170" width="38" height="18" rx="9" fill="#22d3ee" transform="rotate(25 319 179)"/><rect x="300" y="170" width="19" height="18" rx="9" fill="#f8fafc" transform="rotate(25 319 179)"/></g>
-      <circle cx="455" cy="70" r="7" fill="#fbbf24"/><circle cx="310" cy="95" r="5" fill="#22d3ee"/>
-    </g>
-  </g>
-  <rect x="1" y="1" width="998" height="278" rx="21" fill="none" stroke="#24305e" stroke-width="2"/>
-  <g class="f">
-    <rect x="40" y="34" width="212" height="32" rx="16" fill="#c084fc" fill-opacity=".18"/>
-    <circle cx="60" cy="50" r="6" fill="#c084fc" class="pulse"/>
-    <text x="74" y="56" font-size="15" font-weight="800" fill="#d8b4fe" letter-spacing="1.5">CLIENT PROJECT</text>
-    <text x="40" y="130" font-size="44" font-weight="800" fill="#f8fafc">Vermonnutra</text>
-    <text x="40" y="172" font-size="21" fill="#cbd5e1">Online store for a calcium supplements brand,</text>
-    <text x="40" y="200" font-size="21" fill="#cbd5e1">fast on mobile and audited for security.</text>
-    <g font-size="16" font-weight="700"><rect x="40" y="224" width="80" height="32" rx="16" fill="#22d3ee" fill-opacity=".18"/><text x="80" y="246" text-anchor="middle" fill="#67e8f9">React</text><rect x="130" y="224" width="99" height="32" rx="16" fill="#2dd4bf" fill-opacity=".18"/><text x="179.5" y="246" text-anchor="middle" fill="#5eead4">Node.js</text><rect x="239" y="224" width="99" height="32" rx="16" fill="#2dd4bf" fill-opacity=".18"/><text x="288.5" y="246" text-anchor="middle" fill="#5eead4">MongoDB</text><rect x="348" y="224" width="128" height="32" rx="16" fill="#c084fc" fill-opacity=".18"/><text x="412" y="246" text-anchor="middle" fill="#d8b4fe">Cloudinary</text></g>
-  </g>
-</svg>
+svg xmlns=httpwww.w3.org2000svg width=1000 height=280 viewBox=0 0 1000 280
+  defsclipPath id=crect width=1000 height=280 rx=22clipPath
+  linearGradient id=bg x1=0 y1=0 x2=1 y2=1stop offset=0 stop-color=#0b1226stop offset=1 stop-color=#141f45linearGradientdefs
+  style
+    .f{font-family'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .fl{animationfl 6s ease-in-out infinite}@keyframes fl{50%{transformtranslateY(-8px)}}
+    .pulse{animationpu 1.6s ease-in-out infinite}@keyframes pu{50%{opacity.25}}
+    .cap{animationcp 3s ease-in-out infinite}.cap2{animationcp 3s ease-in-out .8s infinite}@keyframes cp{50%{transformtranslateY(-10px)}}
+  style
+  g clip-path=url(#c)
+    rect width=1000 height=280 fill=url(#bg)
+    circle class=fl cx=880 cy=70 r=175 fill=#c084fc
+    circle cx=690 cy=235 r=28 fill=#2dd4bf
+    g transform=translate(440 28) scale(1.12)
+      g class=fl
+        rect x=352 y=40 width=64 height=18 rx=5 fill=#f8fafc
+        rect x=340 y=58 width=88 height=150 rx=18 fill=#f8fafc
+        rect x=340 y=100 width=88 height=66 fill=#c084fc
+        text x=384 y=128 text-anchor=middle class=f font-size=13 font-weight=900 fill=#fff letter-spacing=1CALCIUMtext
+        text x=384 y=150 text-anchor=middle class=f font-size=20 font-weight=900 fill=#fffCatext
+      g
+      g class=caprect x=432 y=150 width=38 height=18 rx=9 fill=#fbbf24 transform=rotate(-30 451 159)rect x=432 y=150 width=19 height=18 rx=9 fill=#f8fafc transform=rotate(-30 451 159)g
+      g class=cap2rect x=300 y=170 width=38 height=18 rx=9 fill=#22d3ee transform=rotate(25 319 179)rect x=300 y=170 width=19 height=18 rx=9 fill=#f8fafc transform=rotate(25 319 179)g
+      circle cx=455 cy=70 r=7 fill=#fbbf24circle cx=310 cy=95 r=5 fill=#22d3ee
+    g
+  g
+  rect x=1 y=1 width=998 height=278 rx=21 fill=none stroke=#24305e stroke-width=2
+  g class=f
+    rect x=40 y=34 width=212 height=32 rx=16 fill=#c084fc fill-opacity=.18
+    circle cx=60 cy=50 r=6 fill=#c084fc class=pulse
+    text x=74 y=56 font-size=15 font-weight=800 fill=#d8b4fe letter-spacing=1.5CLIENT PROJECTtext
+    text x=40 y=130 font-size=44 font-weight=800 fill=#f8fafcVermonnutratext
+    text x=40 y=172 font-size=21 fill=#cbd5e1Online store for a calcium supplements brand,text
+    text x=40 y=200 font-size=21 fill=#cbd5e1fast on mobile and audited for security.text
+    g font-size=16 font-weight=700rect x=40 y=224 width=80 height=32 rx=16 fill=#22d3ee fill-opacity=.18text x=80 y=246 text-anchor=middle fill=#67e8f9Reacttextrect x=130 y=224 width=99 height=32 rx=16 fill=#2dd4bf fill-opacity=.18text x=179.5 y=246 text-anchor=middle fill=#5eead4Node.jstextrect x=239 y=224 width=99 height=32 rx=16 fill=#2dd4bf fill-opacity=.18text x=288.5 y=246 text-anchor=middle fill=#5eead4MongoDBtextrect x=348 y=224 width=128 height=32 rx=16 fill=#c084fc fill-opacity=.18text x=412 y=246 text-anchor=middle fill=#d8b4feCloudinarytextg
+  g
+svg
