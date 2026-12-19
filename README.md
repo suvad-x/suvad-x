@@ -1,5 +1,6 @@
 <p align="center">
-      <img src="assets/banner.webp" width="100%" alt="Suvaid Dawar — Cybersecurity Student and Full-Stack Developer" /></p>
+  <img src="assets/banner.webp" width="100%" alt="Suvaid Dawar — Cybersecurity Student and Full-Stack Developer" />
+</p>
 
 <p align="center">
   <img src="assets/terminal.svg" width="100%" alt="About me" />
@@ -44,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/suvad-x"><img src="https://img.shields.io/badge/GitHub-suvad--x-0b1226?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-e63946?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/suvad"><img src="https://img.shields.io/badge/LinkedIn-Connect-e63946?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hi-22d3ee?style=for-the-badge&logo=gmail&logoColor=0b1226" /></a>
 </p>
 
