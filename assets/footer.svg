@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+  <defs><clipPath id="c"><rect width="1000" height="170" rx="22"/></clipPath>
+  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#070b1d"/><stop offset="1" stop-color="#16214a"/></linearGradient></defs>
+  <style>
+    .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .fl{animation:fl 7s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
+    .fl2{animation:fl 9s ease-in-out infinite reverse}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="170" fill="url(#bg)"/>
+    <circle class="fl" cx="40" cy="170" r="95" fill="#e63946"/>
+    <circle class="fl2" cx="150" cy="10" r="38" fill="#fbbf24"/>
+    <circle class="fl2" cx="960" cy="20" r="80" fill="#22d3ee"/>
+    <circle class="fl" cx="870" cy="160" r="26" fill="#2dd4bf"/>
+  </g>
+  <text x="500" y="82" text-anchor="middle" class="f" font-size="34" font-weight="800" fill="#f8fafc" font-style="italic">"Learning today, building tomorrow."</text>
+  <text x="500" y="122" text-anchor="middle" class="f" font-size="17" fill="#94a3b8" letter-spacing="3">— SUVAID DAWAR</text>
+</svg>

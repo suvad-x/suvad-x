@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1d"/>
+      <stop offset="1" stop-color="#16214a"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="320" rx="22"/></clipPath>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .float1{animation:fl 7s ease-in-out infinite}
+    .float2{animation:fl 9s ease-in-out infinite reverse}
+    .float3{animation:fl 5s ease-in-out infinite}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .scan{animation:sc 4.5s linear infinite}
+    @keyframes sc{from{transform:translateY(-80px)}to{transform:translateY(340px)}}
+    .cur{animation:bl 1s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .type{animation:ty 3.2s steps(40) .4s both}
+    @keyframes ty{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    .pulse{animation:pu 2s ease-in-out infinite}
+    @keyframes pu{0%,100%{opacity:1}50%{opacity:.3}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    <rect width="1000" height="320" fill="url(#dots)" opacity=".07"/>
+    <g class="float1"><circle cx="905" cy="70" r="175" fill="#e63946"/></g>
+    <g class="float2"><circle cx="745" cy="300" r="105" fill="#22d3ee"/></g>
+    <g class="float3"><circle cx="985" cy="265" r="70" fill="#fbbf24"/></g>
+    <circle cx="640" cy="60" r="16" fill="#2dd4bf" class="float3"/>
+    <circle cx="690" cy="170" r="7" fill="#fbbf24" class="float2"/>
+    <g transform="translate(838 78)">
+      <path d="M62 0 L124 22 V70 C124 112 98 140 62 156 C26 140 0 112 0 70 V22 Z" fill="#0b1226" stroke="#ffffff" stroke-width="5"/>
+      <rect x="38" y="68" width="48" height="40" rx="7" fill="#ffffff"/>
+      <path d="M46 68 V56 a16 16 0 0 1 32 0 V68" fill="none" stroke="#ffffff" stroke-width="7"/>
+      <circle cx="62" cy="85" r="6" fill="#e63946"/>
+      <rect x="59.5" y="86" width="5" height="12" rx="2" fill="#e63946"/>
+    </g>
+    <rect class="scan" x="0" y="0" width="1000" height="70" fill="url(#scan)"/>
+  </g>
+  <g class="f">
+    <rect x="50" y="42" width="262" height="34" rx="17" fill="#e63946" fill-opacity=".15" stroke="#e63946" stroke-opacity=".6"/>
+    <circle cx="70" cy="59" r="5" fill="#e63946" class="pulse"/>
+    <text x="84" y="65" font-size="15" font-weight="700" fill="#ff8a93" letter-spacing="2">UET LAHORE · CYBER SEC</text>
+    <text x="48" y="140" font-size="58" font-weight="800" fill="#f8fafc">Muhammad Suvaid</text>
+    <text x="48" y="204" font-size="58" font-weight="800" fill="#e63946">Dawar</text>
+    <text x="238" y="204" font-size="22" font-weight="600" fill="#94a3b8">Cybersecurity Student · Full-Stack Dev</text>
+  </g>
+  <g class="m">
+    <g class="type"><text x="50" y="262" font-size="20" fill="#22d3ee">&gt; securing the web, one project at a time</text></g>
+    <rect class="cur" x="530" y="245" width="11" height="22" fill="#22d3ee"/>
+  </g>
+</svg>
