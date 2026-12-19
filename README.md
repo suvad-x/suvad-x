@@ -46,7 +46,7 @@
 <p align="center">
   <a href="https://github.com/suvad-x"><img src="https://img.shields.io/badge/GitHub-suvad--x-0b1226?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/suvad"><img src="https://img.shields.io/badge/LinkedIn-Connect-e63946?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hi-22d3ee?style=for-the-badge&logo=gmail&logoColor=0b1226" /></a>
+  <a href="suvad.dawar@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-22d3ee?style=for-the-badge&logo=gmail&logoColor=0b1226" /></a>
 </p>
 
 <br/>
