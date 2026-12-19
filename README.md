@@ -31,6 +31,9 @@
   <a href="https://viosti.com"><img src="assets/viosti.svg" width="100%" alt="Viosti" /></a>
 </p>
 <p align="center">
+  <img src="assets/vermonnutra.svg" width="100%" alt="Vermonnutra" />
+</p>
+<p align="center">
   <a href="https://mine-ludo.vercel.app"><img src="assets/ludo.svg" width="100%" alt="Ludo Online" /></a>
 </p>
 <p align="center">
