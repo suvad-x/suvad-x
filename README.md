@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Muhammad Suvaid Dawar — Cybersecurity Student and Full-Stack Developer" />
-</p>
+      <img src="assets/banner.webp" width="100%" alt="Suvaid Dawar — Cybersecurity Student and Full-Stack Developer" /></p>
 
 <p align="center">
   <img src="assets/terminal.svg" width="100%" alt="About me" />
